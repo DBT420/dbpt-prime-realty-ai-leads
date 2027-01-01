@@ -57,3 +57,41 @@ The automation generates six key outputs:
 
 ## Project Status
 **Completed and tested.**
+
+## Project Screenshots
+### 1. Complete Automation Workflow
+![Complete Zap Workflow](01-zap-workflow.png)
+
+### 2. Google Sheets – Customer Information
+![Google Sheets Customer Data](02-google-sheets-customer-data.png)
+
+### 3. Google Sheets – AI-Generated Results
+![Google Sheets AI Results](03-google-sheets-ai-results.png)
+
+### 4. Gmail – Customer Information and AI Assessment
+![Gmail Notification Part 1](04-gmail-notification-part-1.png)
+
+### 5. Gmail – Personalized Response and Closing
+![Gmail Notification Part 2](05-gmail-notification-part-2.png)
+
+### 6. Successful Results
+![Successful Test Results](12-successful-test-result.png)
+
+## Zap Configuration – Step-by-Step
+### Step 1 - Google Sheets Trigger
+![Google Sheets Trigger](06-step-1-google-sheets-trigger.png)
+
+### Step 2 – Gemini AI Assessment
+![Gemini AI Assessment](07-step-2-gemini-ai-assessment.png)
+
+### Step 3 – Code by Zapier
+![Code by Zapier](08-step-3-code-by-zapier.png)
+
+### Step 4 – Lookup Spreadsheet Row
+![Lookup Spreadsheet Row](09-step-4-lookup-spreadsheet-row.png)
+
+### Step 5 – Update Spreadsheet Row
+![Update Spreadsheet Row](10-step-5-update-spreadsheet-row.png)
+
+### Step 6 – Gmail Send Email
+![Gmail Send Email](11-step-6-gmail-send-email.png) 
